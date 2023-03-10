@@ -38,11 +38,12 @@ What people want:
     - translation to connect people from other countries
     - translate simple stuff from japanese - titles, important stuff, etc.
 
-
-
-
+Public Pages:
+- Main
+- Focus Pages
 
 
 Data Sources:
-- 
+- [Kitsu API](https://kitsu.docs.apiary.io/#reference/manga/trending-manga)
+- [Anilist](https://anilist.github.io/ApiV2-GraphQL-Docs/)
 
