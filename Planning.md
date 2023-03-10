@@ -42,6 +42,10 @@ Public Pages:
 - Main
 - Focus Pages
 
+Analytics:
+- Weekly/Monthly/Yearly Charts
+- Ratings by Episode
+
 
 Data Sources:
 - [Kitsu API](https://kitsu.docs.apiary.io/#reference/manga/trending-manga)
