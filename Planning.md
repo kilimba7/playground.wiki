@@ -1,0 +1,27 @@
+Focus:
+- Anime Watchers
+- Manga Interest
+
+Profile Inspiration:
+![image](https://user-images.githubusercontent.com/22532948/224218556-bcdbf000-6df4-4bb9-99cb-03939a90e470.png)
+![image](https://user-images.githubusercontent.com/22532948/224218585-dc13aee6-393b-4a1f-b05e-f4ca64b19b38.png)
+
+Profile Features:
+- Ratings
+- Optional Review
+
+Main Page:
+- Popular Mangas (+ with friends)
+- Popular Animes (+ with friends)
+- News
+- New
+- Recommended
+
+Show / Book Focus:
+- Links to the opposite
+- Author info
+- Studio info
+
+Data Sources:
+- 
+
