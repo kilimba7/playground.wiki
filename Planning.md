@@ -22,6 +22,27 @@ Show / Book Focus:
 - Author info
 - Studio info
 
+Events:
+- Manga Artist Pop-ups
+
+Social Integration:
+- Twitter?
+- Reddit?
+
+Live Space / Feed / Watchathon:
+- Discord?
+
+What people want:
+- share hot takes
+- **book club or watch club - like capability**
+    - translation to connect people from other countries
+    - translate simple stuff from japanese - titles, important stuff, etc.
+
+
+
+
+
+
 Data Sources:
 - 
 
